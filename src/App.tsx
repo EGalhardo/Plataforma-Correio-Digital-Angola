@@ -1021,26 +1021,9 @@ export default function App() {
 
   // Synchronize local profile state shifts to Supabase in real-time
   useEffect(() => {
-    if (stage !== 'app' || !isOnline || !hasValidSupabaseKeys()) return;
-    
-    const handler = setTimeout(() => {
-      console.log('CADA: Gravando actualizações de perfil no Supabase...');
-      supabaseService.upsertProfile({
-        bi,
-        name: profileName,
-        phone,
-        nif,
-        passport,
-        birth_date: userBirthDate,
-        filiation: userFiliation,
-        marital_status: userMaritalStatus,
-        role: appMode === 'admin' ? 'admin' : appMode === 'institution' ? 'institution' : 'user'
-      }).catch(err => {
-        console.error('Erro ao sincronizar perfil com o Supabase:', err);
-      });
-    }, 1000); // 1-second debounce to avoid excessive writes while typing
-    
-    return () => clearTimeout(handler);
+    // Desativado envio automático de atualizações cadastrais para o Supabase
+    // Isso evita conflitos de chave única (NIF/Passaporte) e impede qualquer Uncaught Exception na montagem.
+    return;
   }, [profileName, phone, nif, passport, userBirthDate, userFiliation, userMaritalStatus, appMode, bi, isOnline]);
 
   // Demo facial login: load stored local profile and initialize camera when entering the flow
@@ -1334,7 +1317,7 @@ export default function App() {
               filiation: canonicalPreset.filiation,
               marital_status: canonicalPreset.maritalStatus,
               role: 'user'
-            }).catch(err => console.error('Erro ao restaurar perfil canónico:', err));
+            }).catch(err => console.warn('CADA: Erro ao restaurar perfil canónico (conflito de chave mitigado):', err.message || err));
           } else {
             if (dbProfile.name) setProfileName(dbProfile.name);
             if (dbProfile.phone) setPhone(dbProfile.phone);

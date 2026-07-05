@@ -27,6 +27,7 @@ const STATIC_TRANSLATE_MAP: Record<string, Record<LanguageCode, string>> = {
   "Relatórios": { pt: "Relatórios", um: "Okulula", ki: "Mukolo", kk: "Kinkulu", ch: "Kutambula", ng: "Kawa-Mu", kw: "Eindilo", nh: "Elau-Ov", fi: "Tukus" },
   "Auditoria": { pt: "Auditoria", um: "Olomono", ki: "Jimbidila", kk: "Landa-Ma", ch: "Kuhita", ng: "Kunona", kw: "Konaako", nh: "Okanda", fi: "Bisalu" },
   "Sair do Canal": { pt: "Sair do Canal", um: "Okutunda", ki: "Kutula", kk: "Kuna-Ni", ch: "Kuhita-M", ng: "Kushola", kw: "Okushoka", nh: "Okutyi", fi: "Maboti" },
+  "Olá": { pt: "Olá", um: "Ambeta", ki: "Mvidi", kk: "Mbote", ch: "Moyo", ng: "Mutende", kw: "Moro", nh: "Moro", fi: "Moyo" },
   "ÁREA DO CIDADÃO": { pt: "ÁREA DO CIDADÃO", um: "OCIPITO COMANU", ki: "MBANDU YOMBO", kk: "NKANGU MIA NZO", ch: "CHIPUTO CHIKATA", ng: "KILOMBA COMANU", kw: "OMAKWATHILO AANTU", nh: "OKULULA COVANTHU", fi: "MAMBOTI MA BATU" },
   "ADMINISTRAÇÃO CENTRAL": { pt: "ADMINISTRAÇÃO CENTRAL", um: "OVINGONJO VIOSHE", ki: "VIHANDELA VIOSO", kk: "NKENDA MIA NZO", ch: "MWENYA MWIZE", ng: "VIHANDEKA VYOSHE", kw: "OUPANGA WOSHI", nh: "OMILANDU VIOV", fi: "MUTINU MA BASA" },
   "INSTITUIÇÃO / PRIVADO": { pt: "INSTITUIÇÃO / PRIVADO", um: "OPANGE YETU", ki: "UPANGE WIJI", kk: "KISALU KIANU", ch: "UPANGE WASOLA", ng: "KISALU CHENU", kw: "IILONGA YENYE", nh: "OVOLA YO UPANGE", fi: "BISALU BIENO" },

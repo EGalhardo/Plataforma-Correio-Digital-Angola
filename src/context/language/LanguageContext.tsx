@@ -75,6 +75,7 @@ function extractTranslatableStrings(): string[] {
 
   // 6. Common interface labels - expanded list
   const extraUI = [
+    "Olá",
     // Navigation & Tabs
     "Painel", "Correio", "Contactos", "Conta", "Trabalhadores", "QR Code", "IA",
     "Instituições", "Correspondências", "Cidadãos", "Relatórios", "Auditoria",

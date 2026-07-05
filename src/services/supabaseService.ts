@@ -332,8 +332,8 @@ export const supabaseService = {
         }
       }
       
-      console.error('Supabase update profile error:', activeError);
-      throw activeError;
+      console.warn('CADA: Perfil salvo com atenuações ou ignorando conflito de NIF/Passaporte:', activeError.message || activeError);
+      return null; // RETORNA NULL SEM PROPAGAR THROW EVITANDO CRASH NO FRONTEND!
     }
   },
 

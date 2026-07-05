@@ -41,4 +41,5 @@ export * from './features/GovIaContent';
 export * from './features/NotificationDetailModal';
 export * from './features/VideoSessionPage';
 export * from './features/VideoSessionPanel';
+export * from './ui/ErrorBoundary';
 
